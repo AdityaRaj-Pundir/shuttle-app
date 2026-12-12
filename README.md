@@ -2,6 +2,7 @@
 
 **Bus reservation app for Purdue students traveling between West Lafayette and Indianapolis**. The goal is to improve the booking experience while continuing to use Rides2U’s existing transportation system. Our main improvements are easier trip selection, clearer reservation status, and automatic weekly bookings for regular commuters.
 
+[Campus Connect page](https://www.purdue.edu/operations/campus-mobility/home/campus-connect-shuttle/).
 
 Students should be able to:
 
@@ -30,7 +31,7 @@ We are **not directly accessing or replacing Rides2U’s database**. Rides2U rem
 * Booking notification through /rides/notify-booked.
 * Upcoming reservations through /rides-future.
 
-## Meeting with Prof. Moser
+### Meeting with Prof. Moser
 
 * No storing OAuth on databases (prefer switching to frontend/static website)
 * Teach users to find their token rather than a network tracking tool on the website
@@ -42,3 +43,10 @@ We are **not directly accessing or replacing Rides2U’s database**. Rides2U rem
 * Test proxyman and alternatives, assess ease of use
 * Test API requests from browser
 * Start working on web page
+
+## Contributions (Progress Update)
+
+* Installed R2U app and Proxyman on my mac and set up initial certificate settings
+* R2U uses Flutter
+* Found API references in the bundle
+* Proxyman did not capture the corresponding schedule requests (bypassed Mac system proxy; to capture this requires a Pro account)
